@@ -1,0 +1,22 @@
+1. Radomisation
+    - in Python, you can use the "random()" library, part of the standard library for python
+
+2. Offset & appending items
+    - Lists = ["item1", "item2"]
+    - can store a lot of related data
+    - order is kept within the list
+    - to print : print(listname[0]) Remember that index starts at 0 from the beginning
+    - Negative indexing starts from -1
+
+    - To chnage item in list
+        listname[1] = "new item name"
+        get the list item and set it equal to the new item
+
+    - To add a new item to the end
+        listname.append("new item") - adds single item to end of list
+
+3. Index errors and working with nested lists
+    - IndexError = when the index is out of range for the list (off by one)
+
+    Nested lists
+    - listname = [list1, list2] --> [["list1", "list1"],["list2","list2]]
